@@ -1,0 +1,21 @@
+{
+  "name": "kenbun-sveltekit-basic",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "packageManager": "npm@12.0.0",
+  "scripts": {
+    "dev": "vite dev",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "@sveltejs/adapter-auto": "7.0.1",
+    "@sveltejs/kit": "2.69.2",
+    "@sveltejs/vite-plugin-svelte": "7.2.0",
+    "svelte": "5.56.4",
+    "vite": "8.1.4",
+    "typescript": "6.0.3"
+  }
+}
